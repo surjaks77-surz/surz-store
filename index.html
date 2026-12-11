@@ -2,190 +2,178 @@
 <html lang="id">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="icon" type="image/png" href="asset/image/surz.ico">
-    <title>SURZ STORE - Trusted Gaming Accounts</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="asset/style/app.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SURZ STORE — Jual Beli Akun Game</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
 </head>
 
 <body>
 
-    <header>
-        <nav class="navbar">
-            <div class="logo-container">
-                <img src="asset/image/surz store logo fix.png" alt="SURZ STORE Logo" class="logo-img">
-            </div>
-            <ul class="nav-menu">
-                <li><a href="#home" class="nav-link active">Home</a></li>
-                <li><a href="#catalog" class="nav-link">Katalog Akun</a></li>
-                <li><a href="#about" class="nav-link">Tentang Kami</a></li>
-            </ul>
-            <a href="#catalog" class="cta-btn">Lihat Stok</a>
-        </nav>
-    </header>
+  <div class="top-hero-zone">
+    <div class="container">
+      <!-- TOP BAR -->
+      <div class="topbar">
+        <!-- HTML di dalam Navbar -->
+        <a href="#" class="surz-navbar-brand">
+          <!-- File 1: Ikon Kristal S -->
+          <div class="surz-icon-wrapper">
+            <img src="asset/image/s_logo.png" alt="Logo SURZ" class="surz-icon-img">
+          </div>
 
-    <!-- HERO SECTION: Dibuat langsung fokus ke jual akun -->
-    <section class="hero" id="home">
-        <div class="hero-content">
+          <!-- File 2: Teks SURZ STORE -->
+          <div class="surz-text-wrapper">
+            <img src="asset/image/surzstore.png" alt="SURZ STORE" class="surz-text-img">
+          </div>
+        </a>
+        <div class="topbar-links">
+          <span>Verified: G2G • Eldorado • ZeusX • GameBoost</span>
+        </div>
+      </div>
 
-            <h1>Dapatkan Akun Game Impianmu di <span>SURZ STORE</span></h1>
-            <p>Penyedia akun game premium dan siap pakai terpercaya. Proses aman, legal, dan bergaransi penuh.</p>
-            <div class="hero-buttons">
-                <a href="#catalog" class="cta-btn">Lihat Katalog</a>
-                <a href="https://wa.me/628563581933" target="_blank" class="secondary-btn"><i
-                        class="fa-brands fa-whatsapp"></i> Hubungi Admin</a>
-            </div>
+      <!-- FLOATING WHITE NAVBAR -->
+      <nav class="floating-nav">
+        <div class="nav-menu">
+          <a href="#" class="active">Beranda</a>
+          <a href="#katalog" data-nav-game="diablo">Diablo Immortal</a>
+          <a href="#katalog" data-nav-game="gs">Grand Summoners</a>
+          <a href="#katalog" data-nav-game="hsr">Honkai Star Rail</a>
+          <a href="#garansi">Garansi</a>
         </div>
-        <div class="hero-image-container">
-            <img src="asset/image/surz store logo fix.png" alt="SURZ STORE Digital Logo" class="hero-logo">
-        </div>
-    </section>
+        <a href="https://wa.me/628563581933" target="_blank" rel="noopener" class="btn-nav-cta">Jual Akun ↗</a>
+      </nav>
 
-    <!-- CATALOG/SERVICES SECTION: Diubah jadi fokus ke kategori game -->
-    <section class="services" id="catalog">
-        <div class="section-title">
-            <h2>Katalog Akun Game</h2>
-            <p>Pilih kategori game yang anda cari untuk melihat detail stok yang tersedia</p>
+      <!-- CENTER BANNER CAROUSEL -->
+      <div class="banner-wrapper">
+        <button type="button" class="slider-arrow arrow-left" id="prevBtn"
+          aria-label="Slide sebelumnya">&#8592;</button>
+        <div class="banner-frame">
+          <div class="banner-slide" id="bannerSlide">
+            <img id="slideImg" src="asset/image/akun1.jpg" alt="Promo Akun">
+            <div class="banner-overlay">
+              <span class="banner-tag" id="slideTag">HOT STOCK • DIABLO IMMORTAL</span>
+              <h2 id="slideTitle">Akun Endgame Ready — Server SEA, EU, NA &amp; SAM</h2>
+              <p id="slideSub">Full akses ganti email • Transaksi aman bergaransi anti hack-back</p>
+            </div>
+          </div>
         </div>
-        <div class="services-grid">
-            <!-- Game 1 -->
-            <div class="service-card"
-                onclick="openModal('Akun Game Mobile', 'Tersedia berbagai pilihan akun Mobile Legends siap pakai. ada akun Diablo Immortal, Grand Summoners, hingga akun smurf dengan harga terjangkau.')">
-                <div class="service-icon">
-                    <i class="fa-solid fa-mobile-screen-button"></i>
-                </div>
-                <h3>Mobile Games</h3>
-                <p>Akun Diablo Immortal & Grand Summoners spesifikasi oke, dengan jaminan 100% aman & bisa change email.
-                </p>
-                <span class="read-more">Lihat Detail Akun &rarr;</span>
-            </div>
-            <!-- Game 2 -->
-            <div class="service-card"
-                onclick="openModal('Akun Game PC', 'Menyediakan akun untuk game PC populer seperti ZZZ, Honkai Star Rail, Genshin Impact, atau game lainnya. Semua akun telah melalui proses pengecekan ketat agar aman dari hack-back.')">
-                <div class="service-icon">
-                    <i class="fa-solid fa-gamepad"></i>
-                </div>
-                <h3>PC Games</h3>
-                <p>Jual akun ZZZ, Genshin Impact, Honkai Star Rail, dan game populer lainnya dengan riwayat bersih.</p>
-                <span class="read-more">Lihat Detail Akun &rarr;</span>
-            </div>
-            <!-- Benefit/Garansi Keamanan -->
-            <div class="service-card"
-                onclick="openModal('Jaminan Garansi Aman', 'Semua transaksi akun di SURZ STORE dilengkapi dengan jaminan data aman (Change Email). Kami memberikan panduan penuh cara mengamankan akun setelah dibeli agar terhindar dari masalah.')">
-                <div class="service-icon">
-                    <i class="fa-solid fa-shield-halved"></i>
-                </div>
-                <h3>100% Aman & Bergaransi</h3>
-                <p>Proses serah terima akun transparan, dibantu sampai tuntas, dan jaminan anti hack-back.</p>
-                <span class="read-more">Baca Syarat Garansi &rarr;</span>
-            </div>
-        </div>
-    </section>
+        <button type="button" class="slider-arrow arrow-right" id="nextBtn"
+          aria-label="Slide berikutnya">&#8594;</button>
 
-    <!-- MODAL POP-UP (Tetap dipertahankan untuk detail spek akun/kategori) -->
-    <div id="serviceModal" class="modal">
-        <div class="modal-content">
-            <span class="close-btn" onclick="closeModal()">&times;</span>
-            <h2 id="modalTitle">Kategori Akun</h2>
-            <p id="modalDescription">Detail stok atau penjelasan keamanan akun.</p>
-            <button id="modalOrderBtn" class="cta-btn" onclick="orderViaWhatsApp()">Tanyakan Stok via WhatsApp</button>
+        <div class="banner-dots" id="bannerDots">
+          <span class="dot active" data-idx="0"></span>
+          <span class="dot" data-idx="1"></span>
+          <span class="dot" data-idx="2"></span>
         </div>
+      </div>
     </div>
+  </div>
 
-    <!-- ABOUT SECTION SIMPEL -->
-    <section class="services" id="about" style="background: transparent; padding-top: 0;">
-        <div class="section-title">
-            <h2>Kenapa SURZ STORE?</h2>
-            <p>Kami fokus memberikan layanan jual akun game yang cepat, transparan, dan mengutamakan keamanan data
-                pembeli di atas segalanya.</p>
+  <!-- 3 KARTU GAME OVERLAP -->
+  <section class="quick-games">
+    <div class="container">
+      <div class="games-row">
+        <a href="#katalog" class="game-box" data-game="diablo">
+          <div class="game-box-text">
+            <h3>Diablo Immortal</h3>
+            <p>Akun</p>
+          </div>
+          <div class="game-thumb-wrap">
+            <img src="asset/image/diabloimmortal.webp" alt="Diablo Immortal" class="game-thumb-mini">
+          </div>
+        </a>
+
+        <a href="#katalog" class="game-box" data-game="gs">
+          <div class="game-box-text">
+            <h3>Grand Summoners</h3>
+            <p>Akun</p>
+          </div>
+          <div class="game-thumb-wrap">
+            <img src="asset/image/grandsummoners.png" alt="Grand Summoners" class="game-thumb-mini">
+          </div>
+        </a>
+
+        <a href="#katalog" class="game-box" data-game="hsr">
+          <div class="game-box-text">
+            <h3>Honkai Star Rail</h3>
+            <p>Akun</p>
+          </div>
+          <div class="game-thumb-wrap">
+            <img src="asset/image/honkai.webp" alt="Honkai Star Rail" class="game-thumb-mini">
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- KATALOG STOK AKUN -->
+  <section class="catalog-section" id="katalog">
+    <div class="container">
+      <div class="section-head">
+        <h2>Stok Akun Ready</h2>
+        <div class="filter-pills">
+          <button type="button" class="pill-btn active" data-game="all">Semua Game</button>
+          <button type="button" class="pill-btn" data-game="diablo">Diablo Immortal</button>
+          <button type="button" class="pill-btn" data-game="gs">Grand Summoners</button>
+          <button type="button" class="pill-btn" data-game="hsr">Honkai Star Rail</button>
         </div>
-    </section>
+      </div>
 
-<!-- SECTION PREVIEW AKUN TERBARU (Di atas footer) -->
-    <section class="account-showcase" id="showcase" style="padding: 40px 20px; background: rgba(255, 255, 255, 0.02);">
-        <div class="section-title" style="text-align: center; margin-bottom: 30px;">
-            <h2 style="font-size: 2rem; color: #fff; margin-bottom: 10px;">Hot Items Ready</h2>
-            <p style="color: #bbb;">Intip spesifikasi 3 akun game yang paling banyak dicari saat ini</p>
+      <div class="stock-grid" id="stockGrid"></div>
+
+      <!-- GARANSI & REPUTASI -->
+      <div class="trust-footer-card" id="garansi">
+        <div class="trust-copy">
+          <h3>100% Aman &amp; Bergaransi Anti Hack-Back</h3>
+          <p>Semua akun memiliki riwayat bersih dan dibantu proses pergantian email sampai tuntas. Ikuti update stok dan promo terbaru di sosial media kami:</p>
         </div>
-        
-        <div class="showcase-grid" style="display: flex; gap: 20px; justify-content: center; flex-wrap: wrap; max-width: 1200px; margin: 0 auto;">
-            
-            <!-- Gambar Akun 1 -->
-            <div class="showcase-card" style="background: #1a1a1a; border: 1px solid #333; border-radius: 8px; overflow: hidden; width: 320px; transition: transform 0.3s;">
-                <img src="asset/image/akun1.jpg" alt="Detail Akun Game 1" style="width: 100%; height: 180px; object-fit: cover; display: block;">
-                <div style="padding: 15px; text-align: center;">
-                    <h3 style="color: #fff; font-size: 1.1rem; margin-bottom: 5px;">Diablo Immortal</h3>
-                    <p style="color: #aaa; font-size: 0.85rem; margin-bottom: 15px;">SEA, EU, NA, & SAM Servers</p>
-                    <a href="https://wa.me/628563581933" target="_blank" class="cta-btn" style="display: inline-block; padding: 8px 16px; font-size: 0.85rem; text-decoration: none;">Cek Akun</a>
-                </div>
-            </div>
-
-            <!-- Gambar Akun 2 -->
-            <div class="showcase-card" style="background: #1a1a1a; border: 1px solid #333; border-radius: 8px; overflow: hidden; width: 320px; transition: transform 0.3s;">
-                <img src="asset/image/akun2.png" alt="Detail Akun Game 2" style="width: 100%; height: 180px; object-fit: cover; display: block;">
-                <div style="padding: 15px; text-align: center;">
-                    <h3 style="color: #fff; font-size: 1.1rem; margin-bottom: 5px;">Grand Summoners</h3>
-                    <p style="color: #aaa; font-size: 0.85rem; margin-bottom: 15px;">Akun Starter & Akun Bercrystal</p>
-                    <a href="https://wa.me/628563581933" target="_blank" class="cta-btn" style="display: inline-block; padding: 8px 16px; font-size: 0.85rem; text-decoration: none;">Cek Akun</a>
-                </div>
-            </div>
-
-            <!-- Gambar Akun 3 -->
-            <div class="showcase-card" style="background: #1a1a1a; border: 1px solid #333; border-radius: 8px; overflow: hidden; width: 320px; transition: transform 0.3s;">
-                <img src="asset/image/akun3.jpg" alt="Detail Akun Game 3" style="width: 100%; height: 180px; object-fit: cover; display: block;">
-                <div style="padding: 15px; text-align: center;">
-                    <h3 style="color: #fff; font-size: 1.1rem; margin-bottom: 5px;">Honkai Star Rail</h3>
-                    <p style="color: #aaa; font-size: 0.85rem; margin-bottom: 15px;">Char Bagus + LC Sign</p>
-                    <a href="https://wa.me/628563581933" target="_blank" class="cta-btn" style="display: inline-block; padding: 8px 16px; font-size: 0.85rem; text-decoration: none;">Cek Akun</a>
-                </div>
-            </div>
-
+        <div class="social-links">
+          <a class="social-btn social-ig" href="https://www.instagram.com/surzstore" target="_blank" rel="noopener" aria-label="Instagram SURZ STORE">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path d="M7 2C4.24 2 2 4.24 2 7v10c0 2.76 2.24 5 5 5h10c2.76 0 5-2.24 5-5V7c0-2.76-2.24-5-5-5H7zm0 2h10c1.66 0 3 1.34 3 3v10c0 1.66-1.34 3-3 3H7c-1.66 0-3-1.34-3-3V7c0-1.66 1.34-3 3-3zm11 1.5a1 1 0 100 2 1 1 0 000-2zM12 7a5 5 0 100 10 5 5 0 000-10zm0 2a3 3 0 110 6 3 3 0 010-6z"/>
+            </svg>
+            <span>Instagram</span>
+          </a>
+          <a class="social-btn social-tt" href="https://www.tiktok.com/@surzstore" target="_blank" rel="noopener" aria-label="TikTok SURZ STORE">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path d="M14 3h2.1c.2 1.2.8 2.3 1.7 3.1.9.8 2 1.3 3.2 1.4V9.7c-1.5 0-2.9-.4-4.2-1.2v6.1c0 1.5-.5 2.9-1.4 4.1-.9 1.2-2.2 2-3.7 2.3-1.5.3-3 .1-4.3-.6-1.3-.7-2.3-1.8-2.9-3.2-.6-1.4-.6-2.9-.2-4.3.4-1.4 1.3-2.6 2.5-3.5 1.2-.8 2.7-1.2 4.1-1.1v2.3c-.8-.2-1.7-.1-2.4.4-.7.4-1.2 1.1-1.4 1.9-.2.8-.1 1.6.3 2.3.4.7 1.1 1.2 1.9 1.4.8.2 1.6.1 2.3-.3.7-.4 1.2-1.1 1.4-1.9.1-.3.1-.6.1-.9V3z"/>
+            </svg>
+            <span>TikTok</span>
+          </a>
         </div>
-    </section>
+      </div>
+    </div>
+  </section>
 
-    <footer>
-        <div class="footer-container">
-            <div class="footer-about">
-                <img src="asset/image/surz store logo fix.png" alt="SURZ STORE" class="logo-img">
-                <p>SURZ STORE - Tempat terpercaya untuk transaksi dan jual akun game di Indonesia.</p>
-            </div>
-            <div class="footer-socials">
-                <a href="https://www.instagram.com/xaviersurzzz" target="_blank" class="social-icon"><i
-                        class="fa-brands fa-instagram"></i></a>
-                <a href="https://www.tiktok.com/@javiersurz77" target="_blank" class="social-icon"><i
-                        class="fa-brands fa-tiktok"></i></a>
-                <a href="https://wa.me/628563581933" target="_blank" class="social-icon"><i
-                        class="fa-brands fa-whatsapp"></i></a>
-            </div>
-            <!-- Tambahkan ini di dalam footer-container, tepat di bawah atau di samping footer-socials -->
+  <footer>
+    <div class="container">
+      © 2026 SURZ STORE — Jual Beli Akun Game Terpercaya
+    </div>
+  </footer>
 
-            <div class="footer-marketplace">
-                <h4>Trusted Seller On</h4>
-                <div class="marketplace-list">
-                    <!-- Ganti href dengan link toko asli milik lu -->
-                    <a href="https://www.g2g.com/javiersurz" target="_blank" class="mkt-link">
-                        <span class="mkt-item"><i class="fa-solid fa-store"></i> G2G</span>
-                    </a>
-                    <a href="https://www.eldorado.gg/users/xaviersurz/shop/Currency" target="_blank" class="mkt-link">
-                        <span class="mkt-item"><i class="fa-solid fa-store"></i> El Dorado</span>
-                    </a>
-                    <a href="https://gameboost.com/seller/xaviersurz" target="_blank" class="mkt-link">
-                        <span class="mkt-item"><i class="fa-solid fa-store"></i> GameBoost</span>
-                    </a>
-                    <a href="https://zeusx.com/seller/xaviersurz-1037414" target="_blank" class="mkt-link">
-                        <span class="mkt-item"><i class="fa-solid fa-store"></i> ZeusX</span>
-                    </a>
-                </div>
-            </div>
-        </div>
-        <div class="footer-bottom">
-            <p>&copy; 2026 SURZ STORE. All Rights Reserved.</p>
-        </div>
-    </footer>
+  <!-- FLOATING TANYA ADMIN -->
+  <a href="https://wa.me/628563581933" target="_blank" rel="noopener" class="floating-admin" aria-label="Tanya Admin via WhatsApp">
+    <img src="asset/image/admin.png" alt="Tanya Admin" class="floating-admin-img">
+  </a>
 
-    <script src="script.js"></script>
+  <!-- MODAL SPEK -->
+  <div class="modal-overlay" id="detailModal">
+    <div class="modal-box">
+      <div class="modal-header">
+        <strong id="modalTitle">Detail Akun</strong>
+        <button type="button" class="modal-close" id="modalClose" aria-label="Tutup modal">&times;</button>
+      </div>
+      <p id="modalDesc" class="modal-desc"></p>
+      <a id="modalWa" href="#" target="_blank" rel="noopener" class="btn-order modal-wa-btn">Beli Akun Ini via
+        WhatsApp</a>
+    </div>
+  </div>
+
 </body>
 
 </html>

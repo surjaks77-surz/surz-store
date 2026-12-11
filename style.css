@@ -1,0 +1,1132 @@
+:root {
+  --brand-dark: #1e1638;
+  --brand-primary: #6d28d9;
+  --brand-light: #8b5cf6;
+  --brand-gradient: linear-gradient(135deg, #4c1d95 0%, #6d28d9 50%, #7c3aed 100%);
+  --surface-white: #ffffff;
+  --bg-page: #f4f5f8;
+  --text-dark: #18181b;
+  --text-muted: #64748b;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  background-color: var(--bg-page);
+  color: var(--text-dark);
+}
+
+.container {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* WRAPPER ATAS BERWARNA BRAND */
+.top-hero-zone {
+  background: var(--brand-gradient);
+  padding-bottom: 95px;
+  position: relative;
+  overflow: hidden;
+}
+
+.top-hero-zone::before {
+  content: "";
+  position: absolute;
+  width: 480px;
+  height: 480px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.05);
+  top: 60px;
+  left: -140px;
+  pointer-events: none;
+}
+
+/* TOP BAR */
+.topbar {
+  padding: 16px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #fff;
+}
+
+.brand-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: #fff;
+  font-weight: 800;
+  font-size: 1.25rem;
+  letter-spacing: -0.02em;
+}
+
+.brand-logo img {
+  height: 38px;
+  width: auto;
+}
+
+.topbar-links {
+  display: flex;
+  gap: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.topbar-links a {
+  color: rgba(255, 255, 255, 0.9);
+  text-decoration: none;
+}
+
+/* FLOATING WHITE NAVBAR */
+.floating-nav {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 8px 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  box-shadow: 0 10px 25px rgba(18, 10, 42, 0.18);
+  margin-bottom: 28px;
+}
+
+.nav-menu {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+  min-width: 0;
+}
+
+.nav-menu a {
+  text-decoration: none;
+  color: var(--text-dark);
+  font-size: 0.88rem;
+  font-weight: 600;
+  padding: 9px 14px;
+  border-radius: 10px;
+  transition: 0.2s;
+  white-space: nowrap;
+}
+
+.nav-menu a.active {
+  background: #f3e8ff;
+  color: var(--brand-primary);
+  border: 1px solid #d8b4fe;
+}
+
+.nav-menu a:hover:not(.active) {
+  background: #f8fafc;
+}
+
+.btn-nav-cta {
+  background: var(--brand-primary);
+  color: #fff;
+  text-decoration: none;
+  font-size: 0.85rem;
+  font-weight: 700;
+  padding: 10px 18px;
+  border-radius: 10px;
+  transition: 0.2s;
+}
+
+.btn-nav-cta:hover {
+  background: #5b21b6;
+}
+
+/* CENTERPIECE BANNER SLIDER */
+.banner-wrapper {
+  max-width: 780px;
+  margin: 0 auto;
+  position: relative;
+}
+
+.banner-frame {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: 18px;
+  overflow: hidden;
+  position: relative;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.35);
+  background: #120d24;
+  border: 2px solid rgba(255, 255, 255, 0.15);
+}
+
+.banner-slide {
+  width: 100%;
+  height: 100%;
+  position: relative;
+}
+
+.banner-slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.banner-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(18, 11, 41, 0.92) 12%, rgba(18, 11, 41, 0.15) 65%);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 26px;
+  color: #fff;
+}
+
+.banner-tag {
+  display: inline-block;
+  width: fit-content;
+  background: #facc15;
+  color: #18181b;
+  font-size: 0.72rem;
+  font-weight: 800;
+  padding: 4px 10px;
+  border-radius: 6px;
+  margin-bottom: 8px;
+  text-transform: uppercase;
+}
+
+.banner-overlay h2 {
+  font-size: clamp(1.25rem, 2.5vw, 1.75rem);
+  font-weight: 800;
+  margin-bottom: 4px;
+}
+
+.banner-overlay p {
+  font-size: 0.88rem;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.slider-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #fff;
+  border: none;
+  color: var(--brand-primary);
+  font-weight: 800;
+  font-size: 1.1rem;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+  z-index: 10;
+}
+
+.arrow-left {
+  left: -18px;
+}
+
+.arrow-right {
+  right: -18px;
+}
+
+.banner-dots {
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+  margin-top: 14px;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 99px;
+  background: rgba(255, 255, 255, 0.35);
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.dot.active {
+  width: 22px;
+  background: #fff;
+}
+
+/* 3 KARTU GAME OVERLAP */
+.quick-games {
+  margin-top: -62px;
+  position: relative;
+  z-index: 20;
+  padding-bottom: 48px;
+}
+
+.games-row {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  align-items: stretch;
+}
+
+.game-box {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  min-height: 112px;
+  height: 100%;
+  text-decoration: none;
+  color: var(--text-dark);
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.07);
+  border: 1px solid #e2e8f0;
+  transition: transform 0.2s, border-color 0.2s, box-shadow 0.2s;
+}
+
+.game-box:hover {
+  transform: translateY(-4px);
+  border-color: var(--brand-light);
+  box-shadow: 0 12px 28px rgba(109, 40, 217, 0.12);
+}
+
+.game-box-text {
+  flex: 1;
+  min-width: 0;
+}
+
+.game-box h3 {
+  font-size: 1.05rem;
+  font-weight: 800;
+  margin-bottom: 6px;
+  line-height: 1.25;
+}
+
+.game-box p {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  line-height: 1.45;
+}
+
+.game-thumb-wrap {
+  width: 88px;
+  height: 64px;
+  min-width: 88px;
+  border-radius: 14px;
+  background: linear-gradient(180deg, #faf7ff 0%, #f3e8ff 100%);
+  border: 1px solid #ede9fe;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  padding: 8px 10px;
+  overflow: hidden;
+}
+
+.game-thumb-mini {
+  display: block;
+  width: 64px;
+  height: 40px;
+  object-fit: contain;
+  object-position: center;
+  flex-shrink: 0;
+}
+
+/* KATALOG AKUN */
+.catalog-section {
+  padding: 12px 0 64px;
+}
+
+.section-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 22px;
+}
+
+.section-head h2 {
+  font-size: 1.35rem;
+  font-weight: 800;
+  color: var(--text-dark);
+}
+
+.filter-pills {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.pill-btn {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  color: var(--text-muted);
+  padding: 8px 16px;
+  border-radius: 99px;
+  font-family: inherit;
+  font-size: 0.85rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.pill-btn:hover {
+  border-color: var(--brand-light);
+  color: var(--brand-primary);
+}
+
+.pill-btn.active {
+  background: var(--brand-primary);
+  border-color: var(--brand-primary);
+  color: #ffffff;
+}
+
+/* GRID STOK AKUN */
+.stock-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
+  gap: 20px;
+  align-items: stretch;
+}
+
+.stock-card {
+  background: #ffffff;
+  border-radius: 16px;
+  border: 1px solid #e2e8f0;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-height: 100%;
+  box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.stock-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 24px rgba(109, 40, 217, 0.12);
+}
+
+.stock-img-wrap {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  height: auto;
+  background: #1e1638;
+  overflow: hidden;
+}
+
+.stock-img-wrap img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+.tag-game {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: rgba(24, 24, 27, 0.85);
+  color: #ffffff;
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 8px;
+}
+
+.tag-ready {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: #dcfce7;
+  color: #15803d;
+  font-size: 0.72rem;
+  font-weight: 800;
+  padding: 4px 10px;
+  border-radius: 8px;
+}
+
+.stock-body {
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.stock-id {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--brand-primary);
+  margin-bottom: 4px;
+}
+
+.stock-title {
+  font-size: 1.05rem;
+  font-weight: 800;
+  line-height: 1.4;
+  margin-bottom: 12px;
+  color: var(--text-dark);
+  min-height: 2.8em;
+  /* menjaga tinggi judul tetap rata antar kartu */
+}
+
+.stock-specs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 16px;
+  min-height: 64px;
+  /* menjaga area spek tetap sejajar */
+  align-content: flex-start;
+}
+
+.stock-specs span {
+  background: #f1f5f9;
+  color: #475569;
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 6px;
+}
+
+.stock-bottom {
+  margin-top: auto;
+  padding-top: 14px;
+  border-top: 1px solid #f1f5f9;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  min-height: 52px;
+  flex-wrap: wrap;
+}
+
+.stock-price {
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: var(--brand-primary);
+}
+
+.card-btns {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.btn-spek {
+  background: #f8fafc;
+  border: 1px solid #cbd5e1;
+  color: var(--text-dark);
+  padding: 8px 12px;
+  border-radius: 10px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.btn-order {
+  background: var(--brand-primary);
+  color: #ffffff;
+  text-decoration: none;
+  padding: 8px 14px;
+  border-radius: 10px;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.btn-order:hover {
+  background: #5b21b6;
+}
+
+/* GARANSI & TRUST BANNER BAWAH */
+.trust-footer-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  padding: 24px;
+  margin-top: 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.trust-copy {
+  flex: 1 1 320px;
+}
+
+.trust-footer-card h3 {
+  font-size: 1.05rem;
+  font-weight: 800;
+  margin-bottom: 6px;
+}
+
+.trust-footer-card p {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  max-width: 620px;
+  line-height: 1.6;
+}
+
+.social-links {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.social-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 16px;
+  border-radius: 12px;
+  text-decoration: none;
+  font-size: 0.88rem;
+  font-weight: 800;
+  border: 1px solid transparent;
+  transition: transform 0.2s, box-shadow 0.2s, background-color 0.2s;
+  min-width: 140px;
+  justify-content: center;
+}
+
+.social-btn svg {
+  width: 20px;
+  height: 20px;
+  fill: currentColor;
+  flex-shrink: 0;
+}
+
+.social-btn:hover {
+  transform: translateY(-2px);
+}
+
+.social-ig {
+  background: linear-gradient(135deg, #fdf2f8 0%, #fff7ed 100%);
+  color: #c24177;
+  border-color: #f9d7e7;
+  box-shadow: 0 4px 12px rgba(194, 65, 119, 0.08);
+}
+
+.social-ig:hover {
+  box-shadow: 0 8px 18px rgba(194, 65, 119, 0.14);
+}
+
+.social-tt {
+  background: #f8fafc;
+  color: #111827;
+  border-color: #dbe3ee;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.06);
+}
+
+.social-tt:hover {
+  box-shadow: 0 8px 18px rgba(15, 23, 42, 0.1);
+}
+
+/* FOOTER */
+footer {
+  background: #1e1638;
+  color: rgba(255, 255, 255, 0.75);
+  text-align: center;
+  padding: 22px 0;
+  font-size: 0.82rem;
+}
+
+/* FLOATING TANYA ADMIN */
+.floating-admin {
+  position: fixed;
+  bottom: 12px;
+  right: 12px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  margin: 0;
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  text-decoration: none;
+  box-shadow: none;
+  z-index: 90;
+  transition: transform 0.2s ease;
+  overflow: visible;
+  line-height: 0;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.floating-admin:hover {
+  transform: translateY(-2px) scale(1.03);
+  box-shadow: none;
+}
+
+.floating-admin:focus,
+.floating-admin:focus-visible {
+  outline: none;
+}
+
+.floating-admin-img {
+  display: block;
+  width: 90px;
+  height: auto;
+  max-width: min(90px, 10vw);
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  background: transparent;
+  outline: none;
+}
+
+/* MODAL DETAIL */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.65);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  z-index: 100;
+}
+
+.modal-overlay.show {
+  display: flex;
+}
+
+.modal-box {
+  background: #ffffff;
+  border-radius: 16px;
+  max-width: 460px;
+  width: 100%;
+  padding: 24px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+}
+
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.modal-close {
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+  color: var(--text-muted);
+}
+
+.modal-desc {
+  font-size: 0.9rem;
+  color: #475569;
+  margin-bottom: 18px;
+  line-height: 1.6;
+}
+
+.modal-wa-btn {
+  display: block;
+  text-align: center;
+  padding: 12px;
+}
+
+@media (max-width: 820px) {
+  .floating-nav {
+    flex-direction: column;
+    align-items: stretch;
+    padding: 10px;
+    gap: 10px;
+  }
+
+  .nav-menu {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    overflow-y: hidden;
+    gap: 8px;
+    padding-bottom: 4px;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: thin;
+  }
+
+  .nav-menu a {
+    flex: 0 0 auto;
+    padding: 9px 12px;
+  }
+
+  .btn-nav-cta {
+    width: 100%;
+    text-align: center;
+  }
+
+  .games-row {
+    grid-template-columns: 1fr;
+  }
+
+  .game-box {
+    min-height: 100px;
+  }
+
+  .arrow-left {
+    left: 8px;
+  }
+
+  .arrow-right {
+    right: 8px;
+  }
+
+  .topbar-links {
+    display: none;
+  }
+
+  .section-head {
+    align-items: flex-start;
+  }
+
+  .stock-grid {
+    gap: 16px;
+  }
+
+  .stock-bottom {
+    align-items: flex-start;
+  }
+
+  .trust-footer-card {
+    align-items: flex-start;
+  }
+
+  .social-links {
+    width: 100%;
+  }
+
+  .social-btn {
+    flex: 1 1 160px;
+  }
+
+  .floating-admin-img {
+    width: 72px;
+    max-width: 72px;
+  }
+}
+
+@media (max-width: 420px) {
+  .container {
+    padding: 0 16px;
+  }
+
+  .top-hero-zone {
+    padding-bottom: 80px;
+  }
+
+  .banner-overlay {
+    padding: 18px;
+  }
+
+  .banner-overlay h2 {
+    font-size: 1.1rem;
+  }
+
+  .banner-overlay p {
+    font-size: 0.8rem;
+  }
+
+  .game-box {
+    padding: 16px;
+  }
+
+  .game-thumb-wrap {
+    width: 78px;
+    min-width: 78px;
+    height: 58px;
+  }
+
+  .stock-body {
+    padding: 16px;
+  }
+
+  .stock-title {
+    min-height: 0;
+  }
+
+  .stock-specs {
+    min-height: 0;
+  }
+
+  .stock-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .card-btns {
+    width: 100%;
+  }
+
+  .card-btns .btn-spek,
+  .card-btns .btn-order {
+    flex: 1;
+    text-align: center;
+  }
+
+  .trust-footer-card {
+    padding: 18px;
+  }
+
+  .modal-box {
+    padding: 20px;
+  }
+}
+
+.logo-anim {
+  height: 38px;
+  width: auto;
+  border-radius: 8px;
+  animation: logoFloat 3.6s ease-in-out infinite;
+  transition: transform 0.25s ease;
+}
+
+.brand-logo:hover .logo-anim {
+  transform: scale(1.08) rotate(-2deg);
+}
+
+@keyframes logoFloat {
+
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-2px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .logo-anim {
+    animation: none;
+  }
+}
+
+/* Container Utama di Navbar */
+.pg-style-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  text-decoration: none;
+  padding: 4px 10px;
+  border-radius: 999px;
+  position: relative;
+  overflow: hidden;
+}
+
+/* 1. BAGIAN IKON KRISTAL (Kiri) - Gerak 3D Flip/Sway ala Emblem Game */
+.logo-icon-box {
+  width: 38px;
+  /* Lebar area ikon kristal */
+  height: 44px;
+  /* Tinggi navbar */
+  overflow: hidden;
+  position: relative;
+  perspective: 500px;
+  flex-shrink: 0;
+}
+
+.logo-icon-box img {
+  height: 44px;
+  width: auto;
+  max-width: none;
+  /* Menggeser posisi gambar agar hanya menampilkan bagian ikon kristal */
+  object-fit: cover;
+  object-position: 18% center;
+  animation: emblemSpin3D 4.5s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+  filter: drop-shadow(0 0 8px rgba(147, 51, 234, 0.5));
+}
+
+/* 2. BAGIAN TEKS SURZ STORE (Kanan) - Diam Tegas + Kilau Menyapu */
+.logo-text-box {
+  width: 105px;
+  /* Lebar area tulisan SURZ STORE */
+  height: 44px;
+  overflow: hidden;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.logo-text-box img {
+  height: 44px;
+  width: auto;
+  max-width: none;
+  /* Menggeser posisi gambar agar hanya menampilkan tulisan SURZ STORE */
+  margin-left: -46px;
+}
+
+/* Efek Kilau Cahaya Menyapu di Atas Teks */
+.pg-style-logo::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -120%;
+  width: 80%;
+  height: 100%;
+  background: linear-gradient(110deg,
+      transparent 20%,
+      rgba(255, 255, 255, 0.85) 50%,
+      rgba(168, 85, 247, 0.35) 60%,
+      transparent 80%);
+  transform: skewX(-20deg);
+  animation: pgLightSweep 3.5s infinite ease-in-out;
+  pointer-events: none;
+  z-index: 2;
+}
+
+/* Animasi Emblem: Menoleh Kiri-Kanan lalu Putar 360 Derajat Cepat */
+@keyframes emblemSpin3D {
+
+  0%,
+  15% {
+    transform: rotateY(0deg) scale(1);
+  }
+
+  30% {
+    transform: rotateY(-25deg) scale(1.05);
+  }
+
+  45% {
+    transform: rotateY(25deg) scale(1.05);
+  }
+
+  65%,
+  100% {
+    transform: rotateY(360deg) scale(1);
+  }
+}
+
+/* Animasi Sapuan Cahaya Kiri ke Kanan */
+@keyframes pgLightSweep {
+  0% {
+    left: -120%;
+  }
+
+  45%,
+  100% {
+    left: 160%;
+  }
+}
+
+/* Hover Effect: Makin responsif saat disentuh kursor */
+.pg-style-logo:hover .logo-icon-box img {
+  filter: drop-shadow(0 0 12px rgba(147, 51, 234, 0.9));
+}
+
+/* Container Utama di Navbar */
+.surz-navbar-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  /* Jarak antara ikon kristal & teks */
+  text-decoration: none;
+  padding: 4px 12px;
+  border-radius: 999px;
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.3s ease;
+}
+
+/* --- BAGIAN 1: IKON KRISTAL (GERAK 3D KIRI-KANAN & SPIN) --- */
+.surz-icon-wrapper {
+  perspective: 600px;
+  /* Mengaktifkan kedalaman 3D */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.surz-icon-img {
+  height: 40px;
+  /* Sesuaikan tinggi ikon */
+  width: auto;
+  display: block;
+  transform-style: preserve-3d;
+  animation: surzEmblem3D 4.5s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+  filter: drop-shadow(0 0 8px rgba(147, 51, 234, 0.45));
+}
+
+/* --- BAGIAN 2: TEKS SURZ STORE (DIAM TEGAS + KILAU) --- */
+.surz-text-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+}
+
+.surz-text-img {
+  height: 32px;
+  /* Sesuaikan tinggi teks agar proporsional dengan ikon */
+  width: auto;
+  display: block;
+}
+
+/* Efek Kilau Cahaya Menyapu dari Kiri ke Kanan */
+.surz-navbar-brand::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -120%;
+  width: 75%;
+  height: 100%;
+  background: linear-gradient(115deg,
+      transparent 20%,
+      rgba(255, 255, 255, 0.85) 50%,
+      rgba(192, 132, 252, 0.4) 60%,
+      transparent 80%);
+  transform: skewX(-22deg);
+  animation: surzLightSweep 3.8s infinite ease-in-out;
+  pointer-events: none;
+}
+
+/* --- INTERAKSI SAAT KURSOR DIARAHKAN (HOVER) --- */
+.surz-navbar-brand:hover {
+  transform: scale(1.04);
+}
+
+.surz-navbar-brand:hover .surz-icon-img {
+  filter: drop-shadow(0 0 14px rgba(168, 85, 247, 0.9));
+}
+
+/* --- KEYFRAMES ANIMASI --- */
+/* Gerak 3D: Menoleh kiri -> kanan -> putar 360 derajat (tanpa naik-turun) */
+@keyframes surzEmblem3D {
+
+  0%,
+  15% {
+    transform: rotateY(0deg);
+  }
+
+  28% {
+    transform: rotateY(-28deg);
+  }
+
+  42% {
+    transform: rotateY(28deg);
+  }
+
+  65%,
+  100% {
+    transform: rotateY(360deg);
+  }
+}
+
+/* Sapuan cahaya kiri ke kanan */
+@keyframes surzLightSweep {
+  0% {
+    left: -120%;
+  }
+
+  40%,
+  100% {
+    left: 160%;
+  }
+}
